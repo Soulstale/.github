@@ -1,1 +1,1 @@
-<img src="../Soulstale.svg" width="300" alt="Soulstale">
+<img src="../Soulstale.svg" width="500" alt="Soulstale">
