@@ -2,4 +2,4 @@
 
 ---
 
-Every soul tells a different battle.
+*Every soul tells a different battle.*
